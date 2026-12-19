@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Hemanshi Weds Sahil — Digital Kankotri | 18th January 2027</title>
+  <meta name="description" content="Wedding Invitation of Hemanshi & Sahil — 18th January 2027, Oshwal Centre, Jamnagar. Rabadiya Family cordially invites you." />
+  <meta property="og:title" content="Hemanshi Weds Sahil — Wedding Invitation" />
+  <meta property="og:description" content="Join us on 18th January 2027 at Oshwal Centre, Jamnagar to bless Hemanshi & Sahil." />
+  <meta name="theme-color" content="#6E2822" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="curtain-locked">
+  <!-- Floating Subtle Petals Layer (CSS animated, subtle, pointer-events: none) -->
+  <div class="petal-layer" aria-hidden="true" id="petalLayer"></div>
+
+  <!-- =========================================================
+       OPENING ROYAL DOUBLE-DOOR CURTAIN (Tap to Swing Open)
+  ========================================================== -->
+  <section id="curtain" class="curtain" aria-label="Open Wedding Invitation">
+    <div class="doors-stage">
+      <!-- Left Swinging Ivory-Gold Door -->
+      <div class="door door-left" aria-hidden="true">
+        <div class="door-frame-inner">
+          <img src="assets/blossom-left.png" alt="" class="blossom blossom-tl" />
+          <div class="door-arch-panel">
+            <span class="door-corner tl"></span>
+            <span class="door-corner bl"></span>
+          </div>
+          <div class="door-handle door-handle-left"></div>
+        </div>
+      </div>
+
+      <!-- Right Swinging Ivory-Gold Door -->
+      <div class="door door-right" aria-hidden="true">
+        <div class="door-frame-inner">
+          <img src="assets/blossom-right.png" alt="" class="blossom blossom-tr" />
+          <div class="door-arch-panel">
+            <span class="door-corner tr"></span>
+            <span class="door-corner br"></span>
+          </div>
+          <div class="door-handle door-handle-right"></div>
+        </div>
+      </div>
+
+      <!-- Center Seam Seal & Invitation Details -->
+      <div class="curtain-centerpiece">
+        <div class="invocations">
+          <span data-en="|| SHREE GANESHAY NAMAH ||" data-gu="|| શ્રી ગણેશાય નમઃ ||">|| SHREE GANESHAY NAMAH ||</span>
+          <span class="dot-sep" aria-hidden="true">❖</span>
+          <span data-en="|| SHREE KHODIYAR MATAJI ||" data-gu="|| શ્રી ખોડિયાર માતાજી ||">|| SHREE KHODIYAR MATAJI ||</span>
+        </div>
+
+        <p class="curtain-kicker" data-en="You're Invited • Shubh Vivah Kankotri" data-gu="સ્નેહભર્યું આમંત્રણ • શુભ લગ્ન કંકોત્રી">You're Invited • Shubh Vivah Kankotri</p>
+
+        <div class="crest-stage">
+          <img src="assets/lotus-mandala.png" alt="" class="crest-mandala" aria-hidden="true" />
+          <button id="openSealBtn" class="crest-button" type="button" aria-label="Tap to open wedding invitation doors">
+            <img src="assets/sh-crest.png" alt="SH Monogram Crest" class="crest-image" />
+            <span class="crest-ring" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <h1 class="curtain-couple">
+          <span class="script-name" data-en="Hemanshi" data-gu="ચિ. હેમાંશી">Hemanshi</span>
+          <span class="curtain-amp" data-en="&amp;" data-gu="સંગ">&amp;</span>
+          <span class="script-name" data-en="Sahil" data-gu="ચિ. સાહિલ">Sahil</span>
+        </h1>
+        <p class="curtain-date" data-en="18TH JANUARY 2027 • JAMNAGAR" data-gu="૧૮ જાન્યુઆરી ૨૦૨૭ • જામનગર">18TH JANUARY 2027 • JAMNAGAR</p>
+
+        <div id="curtainGuestBadge" class="guest-pill" hidden>
+          <span class="guest-pill-label" data-en="Cordially Invited:" data-gu="સ્નેહી શ્રી:">Cordially Invited:</span>
+          <strong id="curtainGuestName" class="guest-pill-name"></strong>
+        </div>
+
+        <button id="openInviteBtn" class="btn-primary btn-open-invite" type="button">
+          <span data-en="Tap to Open" data-gu="કંકોત્રી ખોલો">Tap to Open</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7" />
+          </svg>
+        </button>
+        <p class="curtain-hint" data-en="Tap the SH seal or doors to unfold the kankotri" data-gu="આમંત્રણ જોવા માટે SH મુદ્રા પર ટચ કરો">Tap the SH seal or doors to unfold the kankotri</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Top Utility Bar (Visible after reveal) -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a href="#cover" class="brand-mark" aria-label="Hemanshi weds Sahil home">
+        <span class="brand-monogram">SH</span>
+        <span class="brand-text">Hemanshi &amp; Sahil</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Invitation sections">
+        <a href="#cover" data-en="Invitation" data-gu="આમંત્રણ">Invitation</a>
+        <a href="#gallery" data-en="Moments" data-gu="તસવીરો">Moments</a>
+        <a href="#moments" data-en="Events" data-gu="પ્રસંગો">Events</a>
+        <a href="#ceremony" data-en="Ceremony" data-gu="લગ્ન વિધિ">Ceremony</a>
+        <a href="#family" class="nav-cta" data-en="Family" data-gu="પરિવાર">Family</a>
+      </nav>
+      <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch between English and Gujarati">
+        <span id="langBadge">ગુજ | EN</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- =========================================================
+         SECTION 1: HERO COVER SHEET (Page 1 Layout)
+    ========================================================== -->
+    <section id="cover" class="section cover-section">
+      <div class="paper-sheet cover-sheet">
+        <img src="assets/blossom-left.png" alt="" class="sheet-blossom sheet-blossom-left" aria-hidden="true" />
+        <img src="assets/blossom-right.png" alt="" class="sheet-blossom sheet-blossom-right" aria-hidden="true" />
+
+        <div class="cover-top-row">
+          <img src="assets/ganesha.png" alt="Shree Ganesh" class="ganesha-mark" />
+          <div class="cover-header-block">
+            <p class="header-flourish">•|| <span class="script-title" data-en="Wedding Invitation" data-gu="શુભ લગ્ન કંકોત્રી">Wedding Invitation</span> ||•</p>
+            <div class="date-pill-badge" data-en="18TH JANUARY 2027, MONDAY" data-gu="૧૮ જાન્યુઆરી ૨૦૨૭, સોમવાર">18TH JANUARY 2027, MONDAY</div>
+          </div>
+          <div class="cover-crest-mini" title="SH Monogram">
+            <img src="assets/sh-crest.png" alt="SH Crest" />
+          </div>
+        </div>
+
+        <!-- Names + Ceremonial Knot -->
+        <div class="hero-names-wrap">
+          <h2 class="hero-bride script-display" data-en="Hemanshi" data-gu="હેમાંશી">Hemanshi</h2>
+          <div class="hero-weds-center">
+            <span class="weds-label" data-en="WEDS" data-gu="સંગ">WEDS</span>
+            <img src="assets/knot.png" alt="Ceremonial wedding knot" class="knot-motif" />
+          </div>
+          <h2 class="hero-groom script-display" data-en="Sahil" data-gu="સાહિલ">Sahil</h2>
+        </div>
+
+        <!-- Personalized To Line -->
+        <div class="to-banner" id="heroToBanner">
+          <span class="to-prefix" data-en="TO," data-gu="સ્નેહી શ્રી,">TO,</span>
+          <span class="to-value" id="heroGuestName">Dearest Family &amp; Friends</span>
+        </div>
+
+        <!-- Live Countdown -->
+        <div class="countdown-card" aria-label="Countdown to Hast Melap">
+          <p class="countdown-caption" data-en="Counting down to Hast Melap • 18 Jan 2027, 7:30 P.M." data-gu="હસ્ત મેળાપ • ૧૮ જાન્યુઆરી ૨૦૨૭, સાંજે ૭:૩૦ કલાકે">Counting down to Hast Melap • 18 Jan 2027, 7:30 P.M.</p>
+          <div class="countdown-grid" id="countdownGrid">
+            <div class="count-box">
+              <span class="count-num" id="cdDays">--</span>
+              <span class="count-unit" data-en="Days" data-gu="દિવસ">Days</span>
+            </div>
+            <div class="count-sep" aria-hidden="true">:</div>
+            <div class="count-box">
+              <span class="count-num" id="cdHours">--</span>
+              <span class="count-unit" data-en="Hours" data-gu="કલાક">Hours</span>
+            </div>
+            <div class="count-sep" aria-hidden="true">:</div>
+            <div class="count-box">
+              <span class="count-num" id="cdMins">--</span>
+              <span class="count-unit" data-en="Minutes" data-gu="મિનિટ">Minutes</span>
+            </div>
+            <div class="count-sep" aria-hidden="true">:</div>
+            <div class="count-box">
+              <span class="count-num" id="cdSecs">--</span>
+              <span class="count-unit" data-en="Seconds" data-gu="સેકન્ડ">Seconds</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cover From Block + Watercolor Bench Illustration -->
+        <div class="cover-bottom-grid">
+          <div class="from-block">
+            <p class="section-diamond-heading" data-en="❖ FROM ❖" data-gu="❖ નિમંત્રક ❖">❖ FROM ❖</p>
+            <ul class="from-names">
+              <li data-en="SHRI RANCHHODBHAI GOVINDBHAI RABADIYA" data-gu="શ્રી રણછોડભાઈ ગોવિંદભાઈ રાબડીયા">SHRI RANCHHODBHAI GOVINDBHAI RABADIYA</li>
+              <li data-en="SHRI MAHENDRABHAI RANCHHODBHAI RABADIYA" data-gu="શ્રી મહેન્દ્રભાઈ રણછોડભાઈ રાબડીયા">SHRI MAHENDRABHAI RANCHHODBHAI RABADIYA</li>
+              <li data-en="SHRI VAIBHAVBHAI MAHENDRABHAI RABADIYA" data-gu="શ્રી વૈભવભાઈ મહેન્દ્રભાઈ રાબડીયા">SHRI VAIBHAVBHAI MAHENDRABHAI RABADIYA</li>
+            </ul>
+            <p class="from-address" data-en="'SAGAR', 64, DIGVIJAY PLOT,&lt;br&gt;SARDAR PATEL NAGAR, JAMNAGAR" data-gu="'સાગર', ૬૪, દિગ્વિજય પ્લોટ,&lt;br&gt;સરદાર પટેલ નગર, જામનગર">
+              'SAGAR', 64, DIGVIJAY PLOT,<br />
+              SARDAR PATEL NAGAR, JAMNAGAR
+            </p>
+            <div class="from-phones">
+              <a href="tel:+919426226896" class="phone-chip" data-en="MO. 94262 26896" data-gu="મો. ૯૪૨૬૨ ૨૬૮૯૬">MO. 94262 26896</a>
+              <a href="tel:+916355424477" class="phone-chip" data-en="63554 24477" data-gu="૬૩૫૫૪ ૨૪૪૭૭">63554 24477</a>
+            </div>
+            <div class="cover-cta-row">
+              <a href="#moments" class="btn-primary" data-en="View Events" data-gu="પ્રસંગો જુઓ">View Events</a>
+              <button type="button" class="btn-outline" id="downloadAllIcsBtn" data-en="Save All Dates (.ics)" data-gu="તારીખ સાચવો (.ics)">Save All Dates (.ics)</button>
+            </div>
+          </div>
+
+          <div class="couple-art-wrap">
+            <img src="assets/couple-bench.png" alt="Watercolor illustration of bride and groom sitting together" class="couple-art" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 1.5: OUR MOMENTS — PRE-WEDDING PHOTO GALLERY
+    ========================================================== -->
+    <section id="gallery" class="section gallery-section">
+      <div class="paper-sheet gallery-sheet">
+        <div class="gallery-header">
+          <p class="section-diamond-heading" data-en="❖ OUR MOMENTS ❖" data-gu="❖ મધુર પળો ❖">❖ OUR MOMENTS ❖</p>
+          <h2 class="script-heading" data-en="Forever Begins Here" data-gu="હેમાંશી અને સાહિલ">Forever Begins Here</h2>
+          <img src="assets/divider-ornament.png" alt="" class="ornament-divider sm" aria-hidden="true" />
+          <p class="gallery-sub" data-en="Pre-wedding &amp; engagement memories of Hemanshi &amp; Sahil • Tap any photo to view full screen." data-gu="પ્રી-વેડિંગ અને સગાઈની યાદગાર તસવીરો • મોટી જોવા કોઈપણ ફોટો પર ટચ કરો.">Pre-wedding &amp; engagement memories of Hemanshi &amp; Sahil • Tap any photo to view full screen.</p>
+        </div>
+
+        <div class="photo-gallery-grid" data-reveal>
+          <figure class="gallery-frame arched">
+            <button type="button" class="photo-trigger" data-photo-index="0" aria-label="View portrait 1 in full screen">
+              <img src="assets/photos/couple-6.jpg" alt="Hemanshi in pastel lotus lehenga holding flowers beside Sahil" loading="lazy" />
+              <figcaption class="photo-caption">Pastel Bloom</figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="photo-trigger" data-photo-index="1" aria-label="View portrait 2 in full screen">
+              <img src="assets/photos/couple-7.jpg" alt="Hemanshi leaning peacefully against Sahil before jharokha arches" loading="lazy" />
+              <figcaption class="photo-caption">Serene Promise</figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="photo-trigger" data-photo-index="2" aria-label="View portrait 3 in full screen">
+              <img src="assets/photos/couple-9.jpg" alt="Hemanshi and Sahil smiling forehead to forehead holding hands" loading="lazy" />
+              <figcaption class="photo-caption">Pure Laughter</figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-frame arched">
+            <button type="button" class="photo-trigger" data-photo-index="3" aria-label="View portrait 4 in full screen">
+              <img src="assets/photos/couple-10.jpg" alt="Hemanshi and Sahil walking together through wooden doors in festive attire" loading="lazy" />
+              <figcaption class="photo-caption">Festive Grace</figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-frame">
+            <button type="button" class="photo-trigger" data-photo-index="4" aria-label="View portrait 5 in full screen">
+              <img src="assets/photos/couple-1.jpeg" alt="Hemanshi and Sahil walking hand in hand in ivory and gold" loading="lazy" />
+              <figcaption class="photo-caption">Together Always</figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="photo-trigger" data-photo-index="5" aria-label="View portrait 6 in full screen">
+              <img src="assets/photos/couple-2.jpeg" alt="Hemanshi and Sahil smiling lovingly holding hands" loading="lazy" />
+              <figcaption class="photo-caption">Pure Joy</figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="photo-trigger" data-photo-index="6" aria-label="View portrait 7 in full screen">
+              <img src="assets/photos/couple-3.jpeg" alt="Close tender embrace of Hemanshi and Sahil" loading="lazy" />
+              <figcaption class="photo-caption">Two Hearts</figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="photo-trigger" data-photo-index="7" aria-label="View portrait 8 in full screen">
+              <img src="assets/photos/couple-4.jpeg" alt="Hemanshi looking lovingly up at Sahil" loading="lazy" />
+              <figcaption class="photo-caption">Golden Hour</figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-frame">
+            <button type="button" class="photo-trigger" data-photo-index="8" aria-label="View portrait 9 in full screen">
+              <img src="assets/photos/couple-5.jpeg" alt="Hemanshi and Sahil smiling while holding hands" loading="lazy" />
+              <figcaption class="photo-caption">Hand in Hand</figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="photo-trigger" data-photo-index="9" aria-label="View portrait 10 in full screen">
+              <img src="assets/photos/couple-8.jpg" alt="Hemanshi and Sahil standing on veranda steps framed by palm" loading="lazy" />
+              <figcaption class="photo-caption">Royal Courtyard</figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="photo-trigger" data-photo-index="10" aria-label="View portrait 11 in full screen">
+              <img src="assets/photos/couple-11.jpg" alt="Classic black and white portrait of Hemanshi and Sahil" loading="lazy" />
+              <figcaption class="photo-caption">Timeless</figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-frame">
+            <button type="button" class="photo-trigger" data-photo-index="11" aria-label="View portrait 12 in full screen">
+              <img src="assets/photos/couple-12.jpg" alt="Hemanshi in champagne gown walking hand in hand with Sahil in garden" loading="lazy" />
+              <figcaption class="photo-caption">Garden Stroll</figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-frame panoramic">
+            <button type="button" class="photo-trigger" data-photo-index="12" aria-label="View wide couple walk portrait in full screen">
+              <img src="assets/photos/couple-13.jpg" alt="Hemanshi and Sahil walking joyfully down flower-lined garden aisle" loading="lazy" />
+              <figcaption class="photo-caption">Walking Into Forever • Hemanshi &amp; Sahil</figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: AUSPICIOUS MOMENTS (Page 3 Jharokha Arch)
+    ========================================================== -->
+    <section id="moments" class="section moments-section">
+      <div class="paper-sheet jharokha-sheet">
+        <!-- Scalloped Cream-Gold Jharokha Arch SVG Frame -->
+        <div class="jharokha-arch-bg" aria-hidden="true">
+          <svg viewBox="0 0 1000 230" preserveAspectRatio="none" class="jharokha-svg">
+            <path d="M 0,230 L 0,185 C 40,180 65,155 72,128 C 110,126 142,102 152,78 C 200,82 238,56 254,36 C 310,48 360,28 386,10 C 435,28 475,18 500,2 C 525,18 565,28 614,10 C 640,28 690,48 746,36 C 762,56 800,82 848,78 C 858,102 890,126 928,128 C 935,155 960,180 1000,185 L 1000,230 Z"
+                  fill="none" stroke="#E5DCB5" stroke-width="14" />
+            <path d="M 14,230 L 14,193 C 52,188 76,164 82,138 C 118,136 149,113 159,90 C 205,94 242,69 258,50 C 312,62 362,42 388,25 C 436,42 475,32 500,17 C 525,32 564,42 612,25 C 638,42 688,62 742,50 C 758,69 795,94 841,90 C 851,113 882,136 918,138 C 924,164 948,188 986,193 L 986,230"
+                  fill="none" stroke="#C8B67A" stroke-width="2" stroke-dasharray="3 3" opacity="0.6" />
+          </svg>
+        </div>
+
+        <div class="jharokha-content">
+          <img src="assets/kalash.png" alt="Sacred Kalash with Swastika" class="kalash-mark" />
+          <div class="invocations stacked">
+            <span data-en="|| SHREE GANESHAY NAMAH ||" data-gu="|| શ્રી ગણેશાય નમઃ ||">|| SHREE GANESHAY NAMAH ||</span>
+            <span data-en="|| SHREE KHODIYAR MATAJI ||" data-gu="|| શ્રી ખોડિયાર માતાજી ||">|| SHREE KHODIYAR MATAJI ||</span>
+          </div>
+          <h2 class="script-heading" data-en="Auspicious Moments" data-gu="માંગલિક અવસરો">Auspicious Moments</h2>
+          <img src="assets/divider-ornament.png" alt="" class="ornament-divider" aria-hidden="true" />
+
+          <div class="manglik-banner">
+            <img src="assets/mandap-icon.png" alt="Mandap ceremony icon" class="folk-icon" />
+            <div class="manglik-text">
+              <p class="manglik-family" data-en="RABADIYA FAMILY" data-gu="રાબડીયા પરિવાર">RABADIYA FAMILY</p>
+              <p class="manglik-line" data-en="INVITES YOU TO ATTEND THE MANGLIK CEREMONY FOR THE OCCASION OF" data-gu="ના શુભ પ્રસંગે માંગલિક અવસરોમાં પધારવા આપ સૌને હાર્દિક આમંત્રણ પાઠવે છે">INVITES YOU TO ATTEND THE MANGLIK CEREMONY FOR THE OCCASION OF</p>
+              <p class="script-subheading" data-en="Hemanshi's" data-gu="ચિ. હેમાંશીના">Hemanshi's</p>
+            </div>
+            <img src="assets/musicians-icon.png" alt="Folk musicians icon" class="folk-icon" />
+          </div>
+
+          <div class="events-grid two-col">
+            <!-- Event 1: Sanjina Geet -->
+            <article class="event-card" data-reveal>
+              <p class="event-kicker" data-en="❖ SANJINA GEET ❖" data-gu="❖ સાંજીના ગીત ❖">❖ SANJINA GEET ❖</p>
+              <p class="event-date" data-en="16-01-2027, SATURDAY" data-gu="તા. ૧૬-૦૧-૨૦૨૭, શનિવાર">16-01-2027, SATURDAY</p>
+              <p class="event-time" data-en="8.00 P.M." data-gu="રાત્રે ૮:૦૦ કલાકે">8.00 P.M.</p>
+              <p class="event-venue" data-en="AT SARDAR PATEL SEVA SAMAJ,&lt;br&gt;64, D.PLOT, JAMNAGAR" data-gu="સરદાર પટેલ સેવા સમાજ,&lt;br&gt;૬૪, દિગ્વિજય પ્લોટ, જામનગર">
+                AT SARDAR PATEL SEVA SAMAJ,<br />
+                64, D.PLOT, JAMNAGAR
+              </p>
+              <div class="event-actions">
+                <a class="chip-link" target="_blank" rel="noopener noreferrer"
+                   href="https://www.google.com/maps/search/?api=1&query=Sardar+Patel+Seva+Samaj+64+Digvijay+Plot+Jamnagar"
+                   data-en="Open Map" data-gu="નકશો જુઓ">
+                  Open Map
+                </a>
+                <button type="button" class="chip-btn" data-ics="sanjina-geet" data-en="Save Date" data-gu="તારીખ સાચવો">Save Date</button>
+              </div>
+            </article>
+
+            <!-- Event 2: Mandap Muhurat -->
+            <article class="event-card" data-reveal>
+              <p class="event-kicker" data-en="❖ MANDAP MUHURAT ❖" data-gu="❖ મંડપ મુહૂર્ત ❖">❖ MANDAP MUHURAT ❖</p>
+              <p class="event-date" data-en="17-01-2027, SUNDAY" data-gu="તા. ૧૭-૦૧-૨૦૨૭, રવિવાર">17-01-2027, SUNDAY</p>
+              <p class="event-time" data-en="7.00 A.M." data-gu="સવારે ૭:૦૦ કલાકે">7.00 A.M.</p>
+              <p class="event-venue" data-en="AT OSHWAL CENTRE,&lt;br&gt;JAMNAGAR" data-gu="ઓસવાળ સેન્ટર,&lt;br&gt;જામનગર">
+                AT OSHWAL CENTRE,<br />
+                JAMNAGAR
+              </p>
+              <div class="event-actions">
+                <a class="chip-link" target="_blank" rel="noopener noreferrer"
+                   href="https://www.google.com/maps/search/?api=1&query=Oshwal+Centre+Jamnagar"
+                   data-en="Open Map" data-gu="નકશો જુઓ">
+                  Open Map
+                </a>
+                <button type="button" class="chip-btn" data-ics="mandap-muhurat" data-en="Save Date" data-gu="તારીખ સાચવો">Save Date</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Bottom Chhatri & Lotus Garden Scenery -->
+        <div class="jharokha-garden-strip" aria-hidden="true">
+          <img src="assets/chhatri-lotus-right.png" alt="" class="chhatri-mirrored" />
+          <img src="assets/lotus-garden.png" alt="" class="lotus-mid-strip" />
+          <img src="assets/chhatri-lotus-right.png" alt="" class="chhatri-right" />
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: WEDDING CEREMONY (Page 4 Spread)
+    ========================================================== -->
+    <section id="ceremony" class="section ceremony-section">
+      <div class="paper-sheet ceremony-sheet">
+        <div class="corner-invocations">
+          <span data-en="|| SHREE GANESHAY NAMAH ||" data-gu="|| શ્રી ગણેશાય નમઃ ||">|| SHREE GANESHAY NAMAH ||</span>
+          <span data-en="|| SHREE KHODIYAR MATAJI ||" data-gu="|| શ્રી ખોડિયાર માતાજી ||">|| SHREE KHODIYAR MATAJI ||</span>
+        </div>
+
+        <div class="ceremony-head">
+          <img src="assets/ganesha.png" alt="Shree Ganesh" class="ganesha-small" />
+          <div>
+            <h2 class="script-heading" data-en="Wedding Ceremony" data-gu="લગ્ન માંગલ્ય">Wedding Ceremony</h2>
+            <img src="assets/divider-ornament.png" alt="" class="ornament-divider" aria-hidden="true" />
+          </div>
+        </div>
+
+        <!-- Formal TO Line -->
+        <div class="formal-to-line">
+          <span data-en="TO," data-gu="સ્નેહી શ્રી,">TO,</span>
+          <span class="formal-to-fill" id="ceremonyGuestName"></span>
+        </div>
+
+        <!-- Host Parents & Bride / Groom Invocation -->
+        <div class="parents-callout">
+          <p class="parents-bold" data-en="SMT. KIRANBEN &amp; SHRI MAHENDRABHAI RANCHHODBHAI RABADIYA" data-gu="અ.સૌ. કિરણબેન તથા શ્રી મહેન્દ્રભાઈ રણછોડભાઈ રાબડીયા">SMT. KIRANBEN &amp; SHRI MAHENDRABHAI RANCHHODBHAI RABADIYA</p>
+          <p class="solicit-line" data-en="GRACIOUSLY SOLICIT YOUR BLESSINGS AND REQUEST THE HONORS" data-gu="ની સુપુત્રી ચિ. હેમાંશીના શુભ લગ્ન પ્રસંગે આપશ્રીને આશીર્વાદ આપવા">GRACIOUSLY SOLICIT YOUR BLESSINGS AND REQUEST THE HONORS</p>
+          <p class="solicit-line" data-en="OF YOUR PRESENCE AT THE WEDDING OF THEIR DAUGHTER" data-gu="સહર્ષ પધારવા ભાવભર્યું આમંત્રણ પાઠવે છે">OF YOUR PRESENCE AT THE WEDDING OF THEIR DAUGHTER</p>
+        </div>
+
+        <div class="couple-union-box">
+          <span class="union-name script-display" data-en="Hemanshi" data-gu="ચિ. હેમાંશી">Hemanshi</span>
+          <span class="union-middle">
+            <span class="with-word" data-en="WITH" data-gu="ના શુભ લગ્ન">WITH</span>
+            <img src="assets/knot.png" alt="" class="knot-small" aria-hidden="true" />
+          </span>
+          <span class="union-name script-display" data-en="Sahil" data-gu="ચિ. સાહિલ">Sahil</span>
+        </div>
+
+        <p class="groom-parents" data-en="SON OF SMT. GEETABEN &amp; SHRI HARESHBHAI JAIRAMBHAI MUNJAPARA" data-gu="અ.સૌ. ગીતાબેન તથા શ્રી હરેશભાઈ જયરામભાઈ મુંજાપરાના સુપુત્ર">
+          SON OF SMT. GEETABEN &amp; SHRI HARESHBHAI JAIRAMBHAI MUNJAPARA
+        </p>
+
+        <!-- Jan Aagman & Hast Melap with Clasped Hands -->
+        <div class="rituals-row">
+          <article class="ritual-box" data-reveal>
+            <img src="assets/divider-ornament.png" alt="" class="mini-rule" aria-hidden="true" />
+            <p class="event-kicker" data-en="❖ JAN AAGMAN ❖" data-gu="❖ જાન આગમન ❖">❖ JAN AAGMAN ❖</p>
+            <p class="event-date" data-en="18-01-2027, MONDAY" data-gu="તા. ૧૮-૦૧-૨૦૨૭, સોમવાર">18-01-2027, MONDAY</p>
+            <p class="event-time" data-en="5.00 P.M." data-gu="સાંજે ૫:૦૦ કલાકે">5.00 P.M.</p>
+            <img src="assets/divider-ornament.png" alt="" class="mini-rule flipped" aria-hidden="true" />
+          </article>
+
+          <div class="hast-melap-emblem">
+            <img src="assets/hast-melap-icon.png" alt="Clasped hands Hast Melap motif" />
+          </div>
+
+          <article class="ritual-box" data-reveal>
+            <img src="assets/divider-ornament.png" alt="" class="mini-rule" aria-hidden="true" />
+            <p class="event-kicker" data-en="❖ HAST MELAP ❖" data-gu="❖ હસ્ત મેળાપ ❖">❖ HAST MELAP ❖</p>
+            <p class="event-date" data-en="18-01-2027, MONDAY" data-gu="તા. ૧૮-૦૧-૨૦૨૭, સોમવાર">18-01-2027, MONDAY</p>
+            <p class="event-time" data-en="7.30 P.M." data-gu="સાંજે ૭:૩૦ કલાકે">7.30 P.M.</p>
+            <img src="assets/divider-ornament.png" alt="" class="mini-rule flipped" aria-hidden="true" />
+          </article>
+        </div>
+
+        <!-- Marriage Venue + Dinner -->
+        <div class="venue-dinner-grid">
+          <article class="venue-card" data-reveal>
+            <p class="event-kicker" data-en="❖ MARRIAGE VENUE ❖" data-gu="❖ લગ્ન સ્થળ ❖">❖ MARRIAGE VENUE ❖</p>
+            <p class="venue-name" data-en="PARTY PLOT NO.2,&lt;br&gt;OSHWAL CENTRE, JAMNAGAR" data-gu="પાર્ટી પ્લોટ નં. ૨,&lt;br&gt;ઓસવાળ સેન્ટર, જામનગર">PARTY PLOT NO.2,<br />OSHWAL CENTRE, JAMNAGAR</p>
+            <img src="assets/divider-ornament.png" alt="" class="mini-rule" aria-hidden="true" />
+            <div class="event-actions centered">
+              <a class="chip-link" target="_blank" rel="noopener noreferrer"
+                 href="https://www.google.com/maps/search/?api=1&query=Party+Plot+No+2+Oshwal+Centre+Jamnagar"
+                 data-en="Directions to Oshwal Centre" data-gu="ઓસવાળ સેન્ટરનો રસ્તો">
+                Directions to Oshwal Centre
+              </a>
+              <button type="button" class="chip-btn" data-ics="wedding-day" data-en="Save Wedding Day (.ics)" data-gu="લગ્ન તારીખ સાચવો">Save Wedding Day (.ics)</button>
+            </div>
+          </article>
+
+          <article class="dinner-card" data-reveal>
+            <p class="event-kicker" data-en="❖ DINNER ❖" data-gu="❖ ભોજન સમારંભ ❖">❖ DINNER ❖</p>
+            <p class="dinner-badge" data-en="ONE / TWO / FAMILY" data-gu="એક / બે / સપરિવાર">ONE / TWO / FAMILY</p>
+            <p class="dinner-details" data-en="18-1-2027, MONDAY FROM 8-00 P.M. ONWARDS&lt;br&gt;AT PARTY PLOT NO.2, OSHWAL CENTRE, JAMNAGAR" data-gu="તા. ૧૮-૦૧-૨૦૨૭, સોમવાર રાત્રે ૮:૦૦ કલાકથી&lt;br&gt;પાર્ટી પ્લોટ નં. ૨, ઓસવાળ સેન્ટર, જામનગર">
+              18-1-2027, MONDAY FROM 8-00 P.M. ONWARDS<br />
+              AT PARTY PLOT NO.2, OSHWAL CENTRE, JAMNAGAR
+            </p>
+            <img src="assets/divider-ornament.png" alt="" class="mini-rule" aria-hidden="true" />
+          </article>
+        </div>
+
+        <!-- Visual Venue Pin Map Preview ("See You Here") -->
+        <div class="venue-map-preview" data-reveal>
+          <div class="map-visual-canvas" aria-hidden="true">
+            <svg viewBox="0 0 640 200" class="jamnagar-map-svg">
+              <defs>
+                <pattern id="mapGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+                  <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(184,158,92,0.22)" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="640" height="200" fill="#f7f1dd" />
+              <rect width="640" height="200" fill="url(#mapGrid)" />
+              <path d="M 0,138 Q 180,104 340,126 T 640,92" fill="none" stroke="#e5dcb5" stroke-width="14" stroke-linecap="round" />
+              <path d="M 110,0 Q 150,105 128,200" fill="none" stroke="#e9e0bd" stroke-width="10" />
+              <path d="M 465,0 Q 435,98 485,200" fill="none" stroke="#e9e0bd" stroke-width="10" />
+              <path d="M 185,120 C 260,82 375,86 452,108" fill="none" stroke="#b89e5c" stroke-width="2.5" stroke-dasharray="6 5" />
+            </svg>
+            <div class="map-pin-badge pin-seva">
+              <span class="pin-dot"></span>
+              <span>
+                <strong data-en="Sardar Patel Seva Samaj" data-gu="સરદાર પટેલ સેવા સમાજ">Sardar Patel Seva Samaj</strong>
+                <small data-en="64, Digvijay Plot" data-gu="૬૪, દિગ્વિજય પ્લોટ">64, Digvijay Plot</small>
+              </span>
+            </div>
+            <div class="map-pin-badge pin-oshwal">
+              <span class="pin-dot main"></span>
+              <span>
+                <strong data-en="Oshwal Centre (Plot No. 2)" data-gu="ઓસવાળ સેન્ટર (પ્લોટ નં. ૨)">Oshwal Centre (Plot No. 2)</strong>
+                <small data-en="Main Wedding Venue • Jamnagar" data-gu="મુખ્ય લગ્ન તથા ભોજન સ્થળ • જામનગર">Main Wedding Venue • Jamnagar</small>
+              </span>
+            </div>
+          </div>
+          <div class="map-footer-bar">
+            <div>
+              <p class="map-caption-title" data-en="❖ THE VENUE — SEE YOU IN JAMNAGAR ❖" data-gu="❖ લગ્ન સ્થળ — જામનગરમાં મળીએ ❖">❖ THE VENUE — SEE YOU IN JAMNAGAR ❖</p>
+              <p class="map-caption-sub" data-en="Party Plot No. 2, Oshwal Centre, Jamnagar • Easy parking available" data-gu="પાર્ટી પ્લોટ નં. ૨, ઓસવાળ સેન્ટર, જામનગર">Party Plot No. 2, Oshwal Centre, Jamnagar • Easy parking available</p>
+            </div>
+            <a class="btn-primary sm-pad" target="_blank" rel="noopener noreferrer"
+               href="https://www.google.com/maps/search/?api=1&query=Party+Plot+No+2+Oshwal+Centre+Jamnagar"
+               data-en="Open in Google Maps" data-gu="Google Maps માં જુઓ">
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+
+        <img src="assets/chhatri-lotus-right.png" alt="" class="corner-chhatri" aria-hidden="true" />
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: FAMILY & COMPLIMENTS (Page 5 Spread)
+    ========================================================== -->
+    <section id="family" class="section family-section">
+      <div class="paper-sheet family-sheet">
+        <h2 class="section-diamond-heading lg" data-en="❖ WITH BEST COMPLIMENTS FROM ❖" data-gu="❖ સ્નેહાધિન ❖">❖ WITH BEST COMPLIMENTS FROM ❖</h2>
+
+        <div class="compliments-columns" data-reveal>
+          <ul class="family-list">
+            <li data-en="LATE AMBABHAI GOVINDBHAI RABADIYA" data-gu="સ્વ. અંબાભાઈ ગોવિંદભાઈ રાબડીયા">LATE AMBABHAI GOVINDBHAI RABADIYA</li>
+            <li data-en="SHRI RANCHHODBHAI GOVINDBHAI RABADIYA" data-gu="શ્રી રણછોડભાઈ ગોવિંદભાઈ રાબડીયા">SHRI RANCHHODBHAI GOVINDBHAI RABADIYA</li>
+            <li data-en="SHRI MAHENDRABHAI RANCHHODBHAI RABADIYA" data-gu="શ્રી મહેન્દ્રભાઈ રણછોડભાઈ રાબડીયા">SHRI MAHENDRABHAI RANCHHODBHAI RABADIYA</li>
+            <li data-en="SHRI DILIPBHAI AMBABHAI RABADIYA" data-gu="શ્રી દિલીપભાઈ અંબાભાઈ રાબડીયા">SHRI DILIPBHAI AMBABHAI RABADIYA</li>
+            <li data-en="LATE BIPINBHAI AMBABHAI RABADIYA" data-gu="સ્વ. બિપીનભાઈ અંબાભાઈ રાબડીયા">LATE BIPINBHAI AMBABHAI RABADIYA</li>
+          </ul>
+          <ul class="family-list">
+            <li data-en="MS. KANTABEN AMBABHAI RABADIYA" data-gu="શ્રીમતી કાન્તાબેન અંબાભાઈ રાબડીયા">MS. KANTABEN AMBABHAI RABADIYA</li>
+            <li data-en="SMT. LABHUBEN RANCHHODBHAI RABADIYA" data-gu="અ.સૌ. લાભુબેન રણછોડભાઈ રાબડીયા">SMT. LABHUBEN RANCHHODBHAI RABADIYA</li>
+            <li data-en="SMT. KIRANBEN MAHENDRABHAI RABADIYA" data-gu="અ.સૌ. કિરણબેન મહેન્દ્રભાઈ રાબડીયા">SMT. KIRANBEN MAHENDRABHAI RABADIYA</li>
+            <li data-en="SMT. RITABEN DILIPBHAI RABADIYA" data-gu="અ.સૌ. રીટાબેન દિલીપભાઈ રાબડીયા">SMT. RITABEN DILIPBHAI RABADIYA</li>
+          </ul>
+        </div>
+
+        <div class="awaiting-maternal-row" data-reveal>
+          <div class="family-subcard">
+            <h3 class="section-diamond-heading" data-en="❖ AWAITING YOUR PRESENCE ❖" data-gu="❖ દર્શનાભિલાષી ❖">❖ AWAITING YOUR PRESENCE ❖</h3>
+            <ul class="family-list compact">
+              <li data-en="SHRI VAIBHAV MAHENDRABHAI RABADIYA" data-gu="શ્રી વૈભવ મહેન્દ્રભાઈ રાબડીયા">SHRI VAIBHAV MAHENDRABHAI RABADIYA</li>
+              <li data-en="SHRI SHYAM DILIPBHAI RABADIYA" data-gu="શ્રી શ્યામ દિલીપભાઈ રાબડીયા">SHRI SHYAM DILIPBHAI RABADIYA</li>
+              <li data-en="SHRI YASHVI DILIPBHAI RABADIYA" data-gu="કુ. યશ્વી દિલીપભાઈ રાબડીયા">SHRI YASHVI DILIPBHAI RABADIYA</li>
+            </ul>
+          </div>
+
+          <div class="dholak-center">
+            <img src="assets/dholak-icon.png" alt="Traditional Dholak and Shehnai" />
+          </div>
+
+          <div class="family-subcard">
+            <h3 class="section-diamond-heading" data-en="❖ MATERNAL FAMILY ❖" data-gu="❖ મોસાળ પક્ષ (મામેરું) ❖">❖ MATERNAL FAMILY ❖</h3>
+            <ul class="family-list compact">
+              <li data-en="LATE KARSHANBHAI LIMBABHAI SANGHANI" data-gu="સ્વ. કરશનભાઈ લીંબાભાઈ સંઘાણી">LATE KARSHANBHAI LIMBABHAI SANGHANI</li>
+              <li data-en="LATE SHAILESHBHAI KARSHANBHAI SANGHANI" data-gu="સ્વ. શૈલેષભાઈ કરશનભાઈ સંઘાણી">LATE SHAILESHBHAI KARSHANBHAI SANGHANI</li>
+              <li data-en="SHRI BHAVESHBHAI KARSHANBHAI SANGHANI" data-gu="શ્રી ભાવેશભાઈ કરશનભાઈ સંઘાણી">SHRI BHAVESHBHAI KARSHANBHAI SANGHANI</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="kinship-stack" data-reveal>
+          <div class="kinship-item">
+            <h3 class="section-diamond-heading" data-en="❖ BHANEJ PAKSH ❖" data-gu="❖ ભાણેજ પક્ષ ❖">❖ BHANEJ PAKSH ❖</h3>
+            <p data-en="SHRI BHARGAV ASHOKBHAI VIRANI" data-gu="શ્રી ભાર્ગવ અશોકભાઈ વિરાણી">SHRI BHARGAV ASHOKBHAI VIRANI</p>
+          </div>
+          <div class="kinship-item">
+            <h3 class="section-diamond-heading" data-en="❖ FAIBA FORAM ❖" data-gu="❖ ફઈબા ફોરમ ❖">❖ FAIBA FORAM ❖</h3>
+            <p data-en="SMT. HARSHABEN ASHOKBHAI VIRANI" data-gu="અ.સૌ. હર્ષાબેન અશોકભાઈ વિરાણી">SMT. HARSHABEN ASHOKBHAI VIRANI</p>
+          </div>
+        </div>
+
+        <div class="swastika-wrap">
+          <img src="assets/swastika-icon.png" alt="Auspicious Swastika" class="swastika-mark" />
+        </div>
+
+        <div class="well-wishers-box" data-reveal>
+          <img src="assets/divider-ornament.png" alt="" class="ornament-divider sm" aria-hidden="true" />
+          <h3 class="section-diamond-heading" data-en="❖ WELL WISHERS ❖" data-gu="❖ શુભેચ્છક ❖">❖ WELL WISHERS ❖</h3>
+          <p class="well-wishers-name" data-en="SAGAR BUILDERS - JAMNAGAR" data-gu="સાગર બિલ્ડર્સ - જામનગર">SAGAR BUILDERS - JAMNAGAR</p>
+          <img src="assets/divider-ornament.png" alt="" class="ornament-divider sm" aria-hidden="true" />
+        </div>
+
+        <div class="sweet-request-card" data-reveal>
+          <h3 class="section-diamond-heading" data-en="❖ SWEET REQUEST ❖" data-gu="❖ મીઠો ટહુકો ❖">❖ SWEET REQUEST ❖</h3>
+          <p class="sweet-quote" data-en="“YOU ARE HEARTLY INVITED TO MY DIDI'S MARRIAGE”" data-gu="“મારી દીદીના લગ્નમાં આપ સૌને હાર્દિક આમંત્રણ છે!”">“YOU ARE HEARTLY INVITED TO MY DIDI'S MARRIAGE”</p>
+          <p class="sweet-sign" data-en="— SHYAM, YASHVI, HET" data-gu="— શ્યામ, યશ્વી, હેત">— SHYAM, YASHVI, HET</p>
+        </div>
+
+        <img src="assets/chhatri-lotus-right.png" alt="" class="corner-chhatri" aria-hidden="true" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-signoff" data-en="WITH LOVE &amp; BLESSINGS • RABADIYA &amp; MUNJAPARA FAMILIES" data-gu="સ્નેહ અને આશીર્વાદ સહ • રાબડીયા અને મુંજાપરા પરિવાર">WITH LOVE &amp; BLESSINGS • RABADIYA &amp; MUNJAPARA FAMILIES</p>
+    <p class="footer-names script-heading" data-en="Hemanshi &amp; Sahil" data-gu="હેમાંશી અને સાહિલ">Hemanshi &amp; Sahil</p>
+    <p class="footer-hashtag">#HemanshiWedsSahil</p>
+    <p class="footer-meta" data-en="'Sagar', 64, Digvijay Plot, Sardar Patel Nagar, Jamnagar • Mo. 94262 26896, 63554 24477" data-gu="'સાગર', ૬૪, દિગ્વિજય પ્લોટ, સરદાર પટેલ નગર, જામનગર • મો. ૯૪૨૬૨ ૨૬૮૯૬, ૬૩૫૫૪ ૨૪૪૭૭">'Sagar', 64, Digvijay Plot, Sardar Patel Nagar, Jamnagar • Mo. 94262 26896, 63554 24477</p>
+  </footer>
+
+  <!-- Fullscreen Gallery Lightbox Modal -->
+  <div id="lightboxModal" class="lightbox" hidden aria-modal="true" role="dialog" aria-label="Couple photo preview">
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close photo preview">&times;</button>
+    <button id="lightboxPrev" class="lightbox-nav prev" type="button" aria-label="Previous photo">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button id="lightboxNext" class="lightbox-nav next" type="button" aria-label="Next photo">&#8250;</button>
+  </div>
+
+  <!-- Mobile Sticky Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile quick navigation">
+    <a href="#cover" data-target="cover" class="active-pill" data-en="Cover" data-gu="આમંત્રણ">Cover</a>
+    <a href="#gallery" data-target="gallery" data-en="Photos" data-gu="તસવીરો">Photos</a>
+    <a href="#moments" data-target="moments" data-en="Events" data-gu="પ્રસંગો">Events</a>
+    <a href="#ceremony" data-target="ceremony" data-en="Venue" data-gu="સ્થળ">Venue</a>
+    <a href="#family" data-target="family" data-en="Family" data-gu="પરિવાર">Family</a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
